@@ -1,0 +1,34 @@
+shadcn components l3ali : 
+- date picker
+- carorussel
+- 
+
+
+
+I want to apply the following updates to my project:
+
+Key changes:
+
+- Chat Page @app-user/src/pages/Messages.tsx  :
+Create a fully designed and styled chat interface with no backend logic, but it should still feel complete and production-ready.
+
+Keep the same base styling, but enhance the visuals, layout, and overall polish to make the UI feel finalized.
+
+- Renter Profiles :
+Create a separate page for renters’ profiles.
+When a user clicks on a renter’s profile, it should navigate to a dedicated page showing that specific renter’s information.
+The profile image, name, and other details should be passed as parameters to render the correct data dynamically. use mockdate for now
+
+Currently, both the user’s own profile and renters’ profiles lead to the same page—this needs to be fixed.
+
+- Date Picker :
+Replace the two current date pickers with a single unified component.
+It should allow users to select a range of dates (from X to X) and optionally choose the year directly within the same picker.
+
+home Page @app-user/src/pages/Home.tsx  
+Redesign the page to match exactly the layout and structure of the provided Figma frame, while maintaining the existing color palette used in the project.
+
+
+
+
+http://127.0.0.1:3845/mcp

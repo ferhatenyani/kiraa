@@ -1,0 +1,178 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Custom Tailwind Theme */
+@theme {
+  /* Custom Colors */
+  --color-primary-50: #f0f9ff;
+  --color-primary-100: #e0f2fe;
+  --color-primary-200: #bae6fd;
+  --color-primary-300: #7dd3fc;
+  --color-primary-400: #38bdf8;
+  --color-primary-500: #0ea5e9;
+  --color-primary-600: #0369a1;
+  --color-primary-700: #075985;
+  --color-primary-800: #0c4a6e;
+  --color-primary-900: #082f49;
+
+  --color-text-primary: #1f2937;
+  --color-text-secondary: #6b7280;
+  --color-text-light: #9ca3af;
+
+  /* Custom Spacing with Clamp */
+  --spacing-xs: clamp(0.25rem, 0.5vw, 0.5rem);
+  --spacing-sm: clamp(0.5rem, 1vw, 0.75rem);
+  --spacing-md: clamp(0.75rem, 1.5vw, 1rem);
+  --spacing-lg: clamp(1rem, 2vw, 1.5rem);
+  --spacing-xl: clamp(1.5rem, 3vw, 2rem);
+  --spacing-2xl: clamp(2rem, 4vw, 3rem);
+  --spacing-3xl: clamp(3rem, 6vw, 4rem);
+  --spacing-4xl: clamp(4rem, 8vw, 6rem);
+
+  /* Font Sizes with Clamp */
+  --font-size-xs: clamp(0.75rem, 0.8vw, 0.875rem);
+  --font-size-sm: clamp(0.875rem, 1vw, 1rem);
+  --font-size-base: clamp(1rem, 1.2vw, 1.125rem);
+  --font-size-lg: clamp(1.125rem, 1.5vw, 1.25rem);
+  --font-size-xl: clamp(1.25rem, 1.8vw, 1.5rem);
+  --font-size-2xl: clamp(1.5rem, 2.5vw, 2rem);
+  --font-size-3xl: clamp(1.875rem, 3vw, 2.5rem);
+  --font-size-4xl: clamp(2.25rem, 4vw, 3rem);
+  --font-size-5xl: clamp(3rem, 5vw, 4rem);
+}
+
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+/* Remove default button styles */
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* Remove default link styles */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Custom Utility Classes */
+.text-clamp-xs { font-size: var(--font-size-xs); }
+.text-clamp-sm { font-size: var(--font-size-sm); }
+.text-clamp-base { font-size: var(--font-size-base); }
+.text-clamp-lg { font-size: var(--font-size-lg); }
+.text-clamp-xl { font-size: var(--font-size-xl); }
+.text-clamp-2xl { font-size: var(--font-size-2xl); }
+.text-clamp-3xl { font-size: var(--font-size-3xl); }
+.text-clamp-4xl { font-size: var(--font-size-4xl); }
+.text-clamp-5xl { font-size: var(--font-size-5xl); }
+
+.p-clamp-xs { padding: var(--spacing-xs); }
+.p-clamp-sm { padding: var(--spacing-sm); }
+.p-clamp-md { padding: var(--spacing-md); }
+.p-clamp-lg { padding: var(--spacing-lg); }
+.p-clamp-xl { padding: var(--spacing-xl); }
+.p-clamp-2xl { padding: var(--spacing-2xl); }
+.p-clamp-3xl { padding: var(--spacing-3xl); }
+.p-clamp-4xl { padding: var(--spacing-4xl); }
+
+.py-clamp-xs { padding-top: var(--spacing-xs); padding-bottom: var(--spacing-xs); }
+.py-clamp-sm { padding-top: var(--spacing-sm); padding-bottom: var(--spacing-sm); }
+.py-clamp-md { padding-top: var(--spacing-md); padding-bottom: var(--spacing-md); }
+.py-clamp-lg { padding-top: var(--spacing-lg); padding-bottom: var(--spacing-lg); }
+.py-clamp-xl { padding-top: var(--spacing-xl); padding-bottom: var(--spacing-xl); }
+.py-clamp-2xl { padding-top: var(--spacing-2xl); padding-bottom: var(--spacing-2xl); }
+.py-clamp-3xl { padding-top: var(--spacing-3xl); padding-bottom: var(--spacing-3xl); }
+.py-clamp-4xl { padding-top: var(--spacing-4xl); padding-bottom: var(--spacing-4xl); }
+
+.px-clamp-xs { padding-left: var(--spacing-xs); padding-right: var(--spacing-xs); }
+.px-clamp-sm { padding-left: var(--spacing-sm); padding-right: var(--spacing-sm); }
+.px-clamp-md { padding-left: var(--spacing-md); padding-right: var(--spacing-md); }
+.px-clamp-lg { padding-left: var(--spacing-lg); padding-right: var(--spacing-lg); }
+.px-clamp-xl { padding-left: var(--spacing-xl); padding-right: var(--spacing-xl); }
+.px-clamp-2xl { padding-left: var(--spacing-2xl); padding-right: var(--spacing-2xl); }
+.px-clamp-3xl { padding-left: var(--spacing-3xl); padding-right: var(--spacing-3xl); }
+
+.gap-clamp-xs { gap: var(--spacing-xs); }
+.gap-clamp-sm { gap: var(--spacing-sm); }
+.gap-clamp-md { gap: var(--spacing-md); }
+.gap-clamp-lg { gap: var(--spacing-lg); }
+.gap-clamp-xl { gap: var(--spacing-xl); }
+.gap-clamp-2xl { gap: var(--spacing-2xl); }
+.gap-clamp-3xl { gap: var(--spacing-3xl); }
+
+.mt-clamp-lg { margin-top: var(--spacing-lg); }
+.mt-clamp-xl { margin-top: var(--spacing-xl); }
+.mt-clamp-2xl { margin-top: var(--spacing-2xl); }
+.mt-clamp-3xl { margin-top: var(--spacing-3xl); }
+
+.mb-clamp-lg { margin-bottom: var(--spacing-lg); }
+.mb-clamp-xl { margin-bottom: var(--spacing-xl); }
+.mb-clamp-2xl { margin-bottom: var(--spacing-2xl); }
+.mb-clamp-3xl { margin-bottom: var(--spacing-3xl); }
+
+/* Leaflet CSS */
+@import 'leaflet/dist/leaflet.css';
+
+/* React DatePicker CSS */
+@import 'react-datepicker/dist/react-datepicker.css';
+
+/* Custom DatePicker Styling */
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker {
+  font-family: 'Inter', sans-serif !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1) !important;
+}
+
+.react-datepicker__header {
+  background-color: #0369a1 !important;
+  border-bottom: none !important;
+  border-radius: 0.75rem 0.75rem 0 0 !important;
+  padding-top: 0.75rem !important;
+}
+
+.react-datepicker__current-month,
+.react-datepicker__day-name {
+  color: white !important;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background-color: #0369a1 !important;
+  border-radius: 0.5rem !important;
+}
+
+.react-datepicker__day:hover {
+  background-color: #bae6fd !important;
+  border-radius: 0.5rem !important;
+}
